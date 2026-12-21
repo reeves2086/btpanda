@@ -13,6 +13,13 @@ export interface Transaction {
 export class TransactionsStore {
   data = $state<Transaction[]>([
     {
+      date: "Nov 20, 2026",
+      amount: "800.00",
+      currency: "USD",
+      type: "Deposit",
+      status: "Completed",
+    },
+    {
       date: "Nov 13, 2026",
       amount: "200.00",
       currency: "USD",
