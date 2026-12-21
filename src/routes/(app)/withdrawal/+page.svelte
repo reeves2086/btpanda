@@ -4,10 +4,10 @@
   import { cubicOut } from "svelte/easing";
   import Icon from "@iconify/svelte";
 
-  const walletBalance = "525,000.00";
-  const walletBalanceNum = 525000.0;
-  const profitBalance = "305,400.00";
-  const profitBalanceNum = 305400.0;
+  const walletBalance = "525,800.00";
+  const walletBalanceNum = 525800.0;
+  const profitBalance = "306,200.00";
+  const profitBalanceNum = 306200.0;
 
   // Recent withdrawal history
   import { transactionsStore } from "$lib/stores/transactions.svelte";
@@ -128,13 +128,13 @@
             <div class="flex items-center justify-between mb-6">
               <div class="flex items-center gap-2 text-white/70">
                 <Icon icon="mdi:wallet-outline" class="text-xl" />
-                <span class="text-sm font-medium uppercase tracking-wider"
-                  >Total Balance</span
-                >
+                <span class="text-sm font-medium uppercase tracking-wider"></span>
+                  Total Balance
+                </span>
               </div>
-              <span class="text-xs bg-white/10 px-2 py-1 rounded text-white/60"
-                >USDT</span
-              >
+              <span class="text-xs bg-white/10 px-2 py-1 rounded text-white/60">
+                USDT
+              </span>
             </div>
 
             <div>
@@ -166,13 +166,13 @@
             <div class="flex items-center justify-between mb-6">
               <div class="flex items-center gap-2 text-white/70">
                 <Icon icon="mdi:safe" class="text-xl" />
-                <span class="text-sm font-medium uppercase tracking-wider"
-                  >Confirmed Profit</span
-                >
+                <span class="text-sm font-medium uppercase tracking-wider">
+                  Confirmed Profit
+                </span>
               </div>
-              <span class="text-xs bg-white/10 px-2 py-1 rounded text-white/60"
-                >CAD (BTC Eq.)</span
-              >
+              <span class="text-xs bg-white/10 px-2 py-1 rounded text-white/60">
+                CAD (BTC Eq.)
+              </span>
             </div>
 
             <div>
@@ -192,13 +192,15 @@
         <label
           for="withdraw-amount"
           class="block text-sm font-medium text-white/70 mb-3"
-          >Withdrawal Amount</label
         >
+          Withdrawal Amount
+        </label>
         <div class="relative">
           <span
             class="absolute left-4 top-1/2 -translate-y-1/2 text-white/40 text-lg font-semibold pointer-events-none"
-            >$</span
           >
+            $
+          </span>
           <input
             id="withdraw-amount"
             type="text"
@@ -267,8 +269,9 @@
           <a
             href="/transactions"
             class="text-sm text-secondary hover:text-white transition-colors"
-            >View All</a
           >
+            View All
+          </a>
         </div>
 
         <div class="glass-card p-0 overflow-hidden">
@@ -341,8 +344,10 @@
             <p>
               For any issues, please contact <a
                 href="/support"
-                class="text-secondary hover:underline">support</a
-              >.
+                class="text-secondary hover:underline"
+              >
+                support
+              </a>.
             </p>
           </div>
         </div>
@@ -401,8 +406,8 @@
         Unable to Withdraw
       </h2>
       <p class="text-white/60 text-sm text-center mb-6 leading-relaxed">
-        To make the remaining balance withdrawable, a total deposit
-        requirement of $2,000 must be fulfilled.
+        To make the remaining balance withdrawable, a total deposit requirement
+        of $2,000 must be fulfilled.
       </p>
 
       <!-- Deposit Amount -->
@@ -411,8 +416,9 @@
           <span class="text-white/50 text-sm">Required Deposit</span>
           <span
             class="text-xs bg-yellow-500/10 text-yellow-400 px-2 py-0.5 rounded-full border border-yellow-500/20"
-            >Refundable</span
           >
+            Refundable
+          </span>
         </div>
         <p class="text-3xl font-bold text-white">
           $1,800.00 <span class="text-base text-white/40 font-normal">USD</span>
