@@ -4,8 +4,8 @@
   import Icon from "@iconify/svelte";
 
   // Mock Data (Hardcoded as per requirements)
-  const walletBalance = "525,000.00";
-  const profitBalance = "305,400.50";
+  const walletBalance = "525,800.00";
+  const profitBalance = "306,200.50";
 
   import { transactionsStore } from "$lib/stores/transactions.svelte";
 
@@ -76,13 +76,13 @@
             <div class="flex items-center justify-between mb-6">
               <div class="flex items-center gap-2 text-white/70">
                 <Icon icon="mdi:wallet-outline" class="text-xl" />
-                <span class="text-sm font-medium uppercase tracking-wider"
-                  >Total Balance</span
-                >
+                <span class="text-sm font-medium uppercase tracking-wider"></span>
+                  Total Balance
+                </span>
               </div>
-              <span class="text-xs bg-white/10 px-2 py-1 rounded text-white/60"
-                >USDT</span
-              >
+              <span class="text-xs bg-white/10 px-2 py-1 rounded text-white/60">
+                USDT
+              </span>
             </div>
 
             <div class="mb-6">
@@ -100,14 +100,15 @@
             </div>
 
             <div class="flex gap-3 mt-4">
-              <a href="/deposit" class="btn-primary py-2 px-4 text-sm w-full"
-                >Deposit</a
-              >
+              <a href="/deposit" class="btn-primary py-2 px-4 text-sm w-full">
+                Deposit
+              </a>
               <a
                 href="/withdrawal"
                 class="btn-outline py-2 px-4 text-sm w-full border-white/10 hover:bg-white/5"
-                >Transfer</a
               >
+                Transfer
+              </a>
             </div>
           </div>
         </div>
@@ -126,13 +127,13 @@
             <div class="flex items-center justify-between mb-6">
               <div class="flex items-center gap-2 text-white/70">
                 <Icon icon="mdi:safe" class="text-xl" />
-                <span class="text-sm font-medium uppercase tracking-wider"
-                  >Confirmed Profit</span
-                >
+                <span class="text-sm font-medium uppercase tracking-wider">
+                  Confirmed Profit
+                </span>
               </div>
-              <span class="text-xs bg-white/10 px-2 py-1 rounded text-white/60"
-                >USD (BTC Eq.)</span
-              >
+              <span class="text-xs bg-white/10 px-2 py-1 rounded text-white/60">
+                USD (BTC Eq.)
+              </span>
             </div>
 
             <div class="mb-6">
@@ -148,8 +149,9 @@
               <a
                 href="/withdrawal"
                 class="btn-outline py-2 px-4 text-sm w-full border-secondary/50 text-secondary hover:bg-secondary/10 hover:border-secondary"
-                >Withdraw Funds</a
               >
+                Withdraw Funds
+              </a>
             </div>
           </div>
         </div>
@@ -162,8 +164,9 @@
           <a
             href="/transactions"
             class="text-sm text-secondary hover:text-white transition-colors"
-            >View All</a
           >
+            View All
+          </a>
         </div>
 
         <div class="glass-card p-0 overflow-hidden">
