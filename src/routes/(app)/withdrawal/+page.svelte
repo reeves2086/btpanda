@@ -128,7 +128,7 @@
             <div class="flex items-center justify-between mb-6">
               <div class="flex items-center gap-2 text-white/70">
                 <Icon icon="mdi:wallet-outline" class="text-xl" />
-                <span class="text-sm font-medium uppercase tracking-wider"></span>
+                <span class="text-sm font-medium uppercase tracking-wider">
                   Total Balance
                 </span>
               </div>
